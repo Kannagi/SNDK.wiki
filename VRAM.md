@@ -7,5 +7,6 @@ To transfer your data to vram you must use SNDK_SendVRAM
 
 
 Example:
-
+```
 SNDK_SendVRAM 0x4000,DATA_FONT_SNDK_S,0x400
+```
