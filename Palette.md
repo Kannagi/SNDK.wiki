@@ -1,4 +1,3 @@
-## Transfert
 To transfer your palette you must use `SNDK_memcopy`
 
 - `SNDK_PALSPR0` - `SNDK_PALSPR7` For the sprite palettes.  
