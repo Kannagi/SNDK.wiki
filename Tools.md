@@ -4,7 +4,7 @@ retrotracker is used like this:
 ```
 ./retrotracker zelda3.xm -rom -gain 10
 ```
-It does not manage any effects (except jumps and temp/BPM change, therefore effects B/D and F).  
+It does not manage any effects (except jumps and tempo/BPM, therefore effects B/D and F).  
 You can use a maximum of 32 KiB of Sample for music.  
 You are entitled to a maximum of 23 instruments, the driver seems to poorly manage notes without rest, I advise leaving a space where to use key off.  
 
