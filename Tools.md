@@ -2,7 +2,7 @@
 
 retrotracker is used like this:
 ```
-./retrotracker zelda3.xm -rom -gain 10
+./retrotracker zelda3.xm -rom -gain 24
 ```
 It does not manage any effects (except jumps and tempo/BPM, therefore effects B/D and F).  
 You can use a maximum of 32 KiB of Sample for music.  
