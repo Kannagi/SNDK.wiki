@@ -10,6 +10,18 @@ Example:
 call SNDK_LoadBG:1,100,100
 ```
 ### SNDK_MAPLIST
+In the "data_list" file, there is a label `SNDK_MAPLIST:` you can indicate all your maps.  
+
+```
+SNDK_MAPLIST:
+
+.data.l   MAP1_DATA:,MAP2_DATA:,0
+.data.w 1024, 1024,
+
+//1 (number map)
+.data.l   MAP3_DATA:,MAP4_DATA:,0
+.data.w 1024, 1024,
+```
 
 ## SNDK_LimiteBG
 Allows to limit the map BG1 or BG 2 automatically
