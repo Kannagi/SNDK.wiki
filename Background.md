@@ -11,18 +11,21 @@ call SNDK_LoadBG:1,100,100
 ```
 
 
-## SNDK_LimiteBG1
-allows to limit the map BG1 automatically
+## SNDK_LimiteBG
+Allows to limit the map BG1 or BG 2 automatically
 
 Example:
 ```
 call SNDK_LimiteBG1:
+call SNDK_LimiteBG2:
 ```
 
-## SNDK_LimiteBG2
-allows to limit the map BG1 automatically
+## SNDK_ScrollMultiBG
+Allows horizontal and/or vertical scrolling
 
+`uint16 flag` indicate which scrolling you want to activate.  
+The flags are: `SNDK_BG1SV` `SNDK_BG1SH` `SNDK_BG2SV` `SNDK_BG2SH`
 Example:
 ```
-call SNDK_LimiteBG2:
+call SNDK_ScrollMultiBG: (SNDK_BG1SV | SNDK_BG1SH)
 ```
