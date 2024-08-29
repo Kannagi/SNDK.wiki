@@ -15,6 +15,7 @@ In the "data_list" file, there is a label `SNDK_MAPLIST:` you can indicate all y
 ```
 SNDK_MAPLIST:
 
+//0 (number map)
 .data.l   MAP1_DATA:,MAP2_DATA:,0
 .data.w 1024, 1024,
 
