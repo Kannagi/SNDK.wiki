@@ -43,6 +43,6 @@ The function displays an 32-bit decimal number.
 - `uint16 posy` position in y *8 pixels.
 - `uint8   pal` palette used.
 
-## .define for pal
+## Define for pal
 
 `SNDK_FONTPAL0` `SNDK_FONTPAL1` `SNDK_FONTPAL2` `SNDK_FONTPAL3` 
