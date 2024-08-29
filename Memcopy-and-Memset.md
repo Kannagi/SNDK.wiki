@@ -20,7 +20,7 @@ Filled a value in RAM  .
 
 Example:
 ```
-SNDK_memcopy BUFFER,DATA_SET,0x200
+SNDK_memset BUFFER,DATA_SET,0x200
 
 DATA_SET:
 .data.b 0x05
