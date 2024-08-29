@@ -10,3 +10,12 @@ You can also simply double click, this will normally create a "demo.smc" rom.
 
 You can use geany which allows you to do this automatically.  
 You can also use VisualCode, unfortunately there is no syntax highlighting for the moment for the higueul language.
+
+## File and folder explanation
+
+Here is what the different files and folders are for:  
+- DATA all your game data is in it  
+- SNDK there is all the SDK code in it, you can modify `header.egl` to rename the name in the ROM and choose the size of the ROM (and if it has a backup too).  
+- src the folder that contains all your files  
+- tools for map, sprite, sound and music conversions.  
+- higueul_make.txt is the simplified equivalent of cmake/xmake etc, you can choose the name of the output rom  
