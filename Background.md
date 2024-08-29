@@ -24,7 +24,8 @@ call SNDK_LimiteBG2:
 Allows horizontal and/or vertical scrolling
 
 `uint16 flag` indicate which scrolling you want to activate.  
-The flags are: `SNDK_BG1SV` `SNDK_BG1SH` `SNDK_BG2SV` `SNDK_BG2SH`
+The flags are: `SNDK_BG1SV` `SNDK_BG1SH` `SNDK_BG2SV` `SNDK_BG2SH`  
+
 Example:
 ```
 call SNDK_ScrollMultiBG: (SNDK_BG1SV | SNDK_BG1SH)
