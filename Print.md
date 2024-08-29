@@ -7,6 +7,13 @@ The function displays text on a single line.
 - `uint16 posy` position in y *8 pixels.
 - `uint8   pal` palette used.
 
+## SNDK_PrintLineErase
+The function delete a certain number of characters.
+
+- `uint16 posx` position in x *8 pixels.
+- `uint16 posy` position in y *8 pixels.
+- `uint8 nchar` delete x character.
+
 ## SNDK_Print
 The function displays text on a multi-line.
 
