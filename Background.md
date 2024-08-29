@@ -9,7 +9,7 @@ Example:
 ```
 call SNDK_LoadBG:1,100,100
 ```
-# SNDK_MAPLIST
+### SNDK_MAPLIST
 
 ## SNDK_LimiteBG
 Allows to limit the map BG1 or BG 2 automatically
