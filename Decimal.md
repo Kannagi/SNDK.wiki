@@ -23,7 +23,7 @@ result = acc
 //and var
 ```
 
-## SNDK_SubDec2  var,0x1300,0x1200
+## SNDK_SubDec2
 Subtract two decimal numbers ( 2 x 16 bits)
 
 ```
