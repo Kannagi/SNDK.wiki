@@ -1,4 +1,5 @@
-
+To read the joy pad, just read the variable: `SNDK_Joypad.pad1l`  
+There is also `pad1h`, and from 1 to 4 
 
 - `SNDK_PAD_B`
 - `SNDK_PAD_Y`
