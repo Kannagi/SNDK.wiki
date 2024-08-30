@@ -18,16 +18,20 @@ result = acc
 Add two decimal numbers ( 2 x 16 bits)
 
 ```
+MODE16
 SNDK_AddDec2 var,0x1300,0x1200 //number 13001200
 result = acc 
 //and var
+MODE8
 ```
 
 ## SNDK_SubDec2
 Subtract two decimal numbers ( 2 x 16 bits)
 
 ```
+MODE16
 SNDK_SubDec2 var,0x1300,0x1200 //number 13001200
 result = acc 
 //and var
+MODE8
 ```
