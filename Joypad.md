@@ -21,6 +21,8 @@ Read `padxl` :
 - `SNDK_PAD_L` 
 - `SNDK_PAD_R`
 
+
+Example:
 ```
 if SNDK_Joypad.npad1l & SNDK_PAD_A
 {
@@ -30,6 +32,5 @@ if SNDK_Joypad.npad1l & SNDK_PAD_A
 if SNDK_Joypad.npad1h & SNDK_PAD_B
 {
 	// code
-}
-		
+}	
 ```
