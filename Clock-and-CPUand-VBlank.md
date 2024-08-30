@@ -9,7 +9,7 @@
 `uint8 SNDK.mcpu` gives the percentage of max CPU used.  
 `uint8 SNDK.pcpu` gives the percentage of max CPU used / s.  
 
-## Vblank
+## SNDK_WaitVBlank
 Allows to wait for the VBlank
 
 ```
