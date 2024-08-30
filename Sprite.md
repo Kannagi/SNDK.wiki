@@ -8,6 +8,12 @@ call SNDK_Sprite_SetOAM: 64
 ## SNDK_SpriteDraw
 Draw Sprite
 
+`uint16 position.x` The X position  
+`uint8  position.y` The Y position  
+`uint8  tile` tile use  
+`uint8 attribute` attribute (palette, flip, priority, tile)  
+`uint8 flag` flag (for OAM High, prio, x enable)  
+
 ## SNDK_SpriteDrawMeta2x2
 Draw a 2x2 meta-sprite
 
