@@ -13,3 +13,9 @@ Here are the different options:
 - `gain 20` by default the sound is at maximum (gain 63) so to reduce the volume, you can use this option.  
 - `-compress` and `-compress2` If the samples are too big, you can use this option.  
 - `-sfx 0`This option allows you to play wav samples (Sample0.wav to Sample31.wav) and create a single .brr file that you can load for your game for sound effects.  
+
+
+## RetroConvert
+
+## RetroTMX
+
