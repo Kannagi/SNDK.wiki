@@ -9,7 +9,7 @@ Manage sprites and their animation automatically
 call SNDK_SpriteEngine: 0,8,2
 ```
 
-#SNDK_SPR_LIST
+### SNDK_SPR_LIST
 For animation, it reads a list like this:
 
 ```
