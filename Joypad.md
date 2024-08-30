@@ -5,7 +5,7 @@ There is also `pad1h`, and from 1 to 4
 `pad` if you keep pressing the key  
 `epad` if you release the key  
 
-Read `pad1h` : 
+Read `padxh` : 
 - `SNDK_PAD_B`
 - `SNDK_PAD_X`
 - `SNDK_PAD_START`
@@ -15,7 +15,7 @@ Read `pad1h` :
 - `SNDK_PAD_LEFT`
 - `SNDK_PAD_RIGHT`
 
-Read `pad1l` : 
+Read `padxl` : 
 - `SNDK_PAD_A`
 - `SNDK_PAD_Y`
 - `SNDK_PAD_L` 
