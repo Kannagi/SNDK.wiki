@@ -34,3 +34,7 @@ Draw a 2x2 meta-sprite
 - `OAM_PAL6`
 - `OAM_PAL7`
 - `OAM_TILE`
+
+### Flag
+- large size : 0x2, 0x8, 0x20, 0x80
+- x enable   : 0x1, 0x4, 0x10, 0x40
