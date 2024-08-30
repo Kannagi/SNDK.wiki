@@ -26,7 +26,7 @@ call SNDK_SPC_Set: LKS_SPC_VOLUME,0x7F,0x7F
 call SNDK_SPC_Set: LKS_SPC_BRR_VOLUME,0x7F,0x7F
 ```
 ### ADDRESS SPC
-`0xA80` DIR Sample  
+`0xA80` DIR Sample SFX
 `0x3000` Sample for music  
 `0x8000-0xB000` Sample for SFX  
 
