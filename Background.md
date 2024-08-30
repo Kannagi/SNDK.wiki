@@ -29,8 +29,8 @@ Allows to limit the map BG1 or BG 2 automatically
 
 Example:
 ```
-call SNDK_LimiteBG1:
-call SNDK_LimiteBG2:
+call SNDK_LimitBG1:
+call SNDK_LimitBG2:
 ```
 
 ## SNDK_ScrollMultiBG
