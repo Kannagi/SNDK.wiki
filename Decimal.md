@@ -7,6 +7,7 @@ result = acc
 ```
 
 ## SNDK_SubDec
+Subtract two decimal numbers
 
 ```
 SNDK_SubDec var,0x13 //number 13
@@ -14,6 +15,7 @@ result = acc
 ```
 
 ## SNDK_AddDec2
+Add two decimal numbers ( 2 x 16 bits)
 
 ```
 SNDK_AddDec2 var,0x1300,0x1200 //number 13001200
@@ -22,6 +24,7 @@ result = acc
 ```
 
 ## SNDK_SubDec2  var,0x1300,0x1200
+Subtract two decimal numbers ( 2 x 16 bits)
 
 ```
 SNDK_SubDec2 var,0x1300,0x1200 //number 13001200
