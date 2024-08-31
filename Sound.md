@@ -38,7 +38,7 @@ call SNDK_SPC_Set: LKS_SPC_BRR_VOLUME,0x7F,0x7F
 - `LKS_SPC_BRR_VOLUME` volume SFX
 
 ### LKS_SPC_PLAY Control
-- `LKS_SPC_STOP ` STOP music
+- `LKS_SPC_STOP ` stop music
 - `LKS_SPC_ON ` enable music
 - `LKS_SPC_REPLAY` enable music and replay
 - `LKS_SPC_PAUSE` pause music
