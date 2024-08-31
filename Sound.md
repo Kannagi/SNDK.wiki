@@ -7,9 +7,9 @@ Allows you to send a command with 2 arguments (`unint8`, `uint16`)
 ## SNDK_SPC_SetData
 Allows you to send data
 
-`uint16 adrs` address data
-`uint16 bank` bank data
-`uint16 size` size to transfer (multiple of 0x200)
+`uint16 adrs` address data  
+`uint16 bank` bank data  
+`uint16 size` size to transfer (multiple of 0x200)  
 
 Example:
 ```
