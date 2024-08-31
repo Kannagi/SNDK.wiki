@@ -26,10 +26,35 @@ call SNDK_SPC_Set: LKS_SPC_VOLUME,0x7F,0x7F
 call SNDK_SPC_Set: LKS_SPC_BRR_VOLUME,0x7F,0x7F
 ```
 ### ADDRESS SPC
-`0xA80` DIR Sample SFX
+`0xA80` DIR Sample SFX  
 `0x3000` Sample for music  
 `0x8000-0xB000` Sample for SFX  
 
 ## Command SPC
 
+- `LKS_SPC_VOLUME` global volume
+- `LKS_SPC_PLAY` play music
+- `LKS_SPC_ADDR` set address
+- `LKS_SPC_BRR_VOLUME` volume SFX
+
+### LKS_SPC_PLAY Control
+- `LKS_SPC_STOP ` STOP music
+- `LKS_SPC_ON ` enable music
+- `LKS_SPC_REPLAY` enable music and replay
+- `LKS_SPC_PAUSE` pause music
+
 ## SNDK_SFX_Engine
+Allows you to manage 4 SFX automatically
+
+`unit8 delay` Delay in frame between each SFX
+```
+SNDK_SFX_Engine: 12
+```
+
+### PlaySFX
+`SNDK_SFX1`, `SNDK_SFX2` , `SNDK_SFX3`, `SNDK_SFX4` 4 variable to play in each channel.  
+
+```
+SNDK_SFX1 = 0 // play SFX 0
+SNDK_SFX2 = 7 // play SFX 7
+```
