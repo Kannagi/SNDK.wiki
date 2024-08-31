@@ -9,12 +9,16 @@ Example:
 SNDK_memcopy SNDK_PALSPR0,RANDI_PAL,0x20
 ```
 
-## SNDK_SendCGRAM 0x00,SNDK_PALBG0,0x200
+## SNDK_SendCGRAM
 Send to palette memory.
 
 - CG address
 - Memory address
 - Size
+
+```
+SNDK_SendCGRAM 0x00,SNDK_PALBG0,0x200
+```
 
 ### Memory address
 
