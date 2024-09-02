@@ -30,6 +30,7 @@ https://www.copetti.org/writings/consoles/super-nintendo/
 https://snes.nesdev.org/wiki/SNESdev_Wiki  
 https://wiki.superfamicom.org/  
 
+## Emulation & Debug
 For emulation, if it's for quick tests SNES9x will do the trick (and from my different tests, it respects the number of cycles).  
 For debugging, I recommend Mesen.  
 https://mesen.ca/
