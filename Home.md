@@ -21,3 +21,17 @@ Here is what the different files and folders are for:
 - `src` the folder that contains all your files  
 - `tools` for map, sprite, sound and music conversions.  
 - `higueul_make.txt` is the simplified equivalent of cmake/xmake etc, you can choose the name of the output rom  
+
+## Knowledge to have for the SNES
+
+You need to have a somewhat general knowledge of what the SNES can do, the dev kit assumes that you know at least a little bit how everything works.  
+
+https://www.copetti.org/writings/consoles/super-nintendo/  
+https://snes.nesdev.org/wiki/SNESdev_Wiki  
+https://wiki.superfamicom.org/  
+
+For emulation, if it's for quick tests SNES9x will do the trick (and from my different tests, it respects the number of cycles).  
+For debugging, I recommend Mesen.  
+https://mesen.ca/
+
+For debugging, you must put the `-mesen` option, so you will have a .mlb file usable with Mesen.
